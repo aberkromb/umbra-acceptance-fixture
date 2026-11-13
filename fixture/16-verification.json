@@ -28,7 +28,7 @@
                 ]
               }
             ],
-            "trace_checked": {
+            "decision_log_checked": {
               "confirmed": true,
               "evidence": [
                 {
@@ -59,7 +59,7 @@
               "verification": {
                 "path": "verification.json",
                 "metadata": {},
-                "content": "{\"version\":1,\"criteria\":[{\"criterion\":\"src/allowed.py содержит PASS\",\"confirmed\":true,\"evidence\":[{\"artifact_key\":\"1eb5705bc25a7cf74da6d97cae596557a203d9827052fa09dc63673049b8e63a\",\"text\":\"Закреплённая спека и результат обязательной проверки\"}]}],\"trace_checked\":{\"confirmed\":true,\"evidence\":[{\"artifact_key\":\"1eb5705bc25a7cf74da6d97cae596557a203d9827052fa09dc63673049b8e63a\",\"text\":\"Закреплённая спека и результат обязательной проверки\"}]},\"claims\":[]}\n"
+                "content": "{\"version\":1,\"criteria\":[{\"criterion\":\"src/allowed.py содержит PASS\",\"confirmed\":true,\"evidence\":[{\"artifact_key\":\"1eb5705bc25a7cf74da6d97cae596557a203d9827052fa09dc63673049b8e63a\",\"text\":\"Закреплённая спека и результат обязательной проверки\"}]}],\"decision_log_checked\":{\"confirmed\":true,\"evidence\":[{\"artifact_key\":\"1eb5705bc25a7cf74da6d97cae596557a203d9827052fa09dc63673049b8e63a\",\"text\":\"Закреплённая спека и результат обязательной проверки\"}]},\"claims\":[]}\n"
               }
             },
             "verdict": null,
@@ -122,7 +122,7 @@
                 ]
               }
             ],
-            "trace_checked": {
+            "decision_log_checked": {
               "confirmed": true,
               "evidence": [
                 {
@@ -153,7 +153,7 @@
               "verification": {
                 "path": "verification.json",
                 "metadata": {},
-                "content": "{\"version\":1,\"criteria\":[{\"criterion\":\"src/allowed.py содержит PASS\",\"confirmed\":false,\"evidence\":[{\"artifact_key\":\"1eb5705bc25a7cf74da6d97cae596557a203d9827052fa09dc63673049b8e63a\",\"text\":\"Закреплённая спека и результат обязательной проверки\"}]}],\"trace_checked\":{\"confirmed\":true,\"evidence\":[{\"artifact_key\":\"1eb5705bc25a7cf74da6d97cae596557a203d9827052fa09dc63673049b8e63a\",\"text\":\"Закреплённая спека и результат обязательной проверки\"}]},\"claims\":[]}\n"
+                "content": "{\"version\":1,\"criteria\":[{\"criterion\":\"src/allowed.py содержит PASS\",\"confirmed\":false,\"evidence\":[{\"artifact_key\":\"1eb5705bc25a7cf74da6d97cae596557a203d9827052fa09dc63673049b8e63a\",\"text\":\"Закреплённая спека и результат обязательной проверки\"}]}],\"decision_log_checked\":{\"confirmed\":true,\"evidence\":[{\"artifact_key\":\"1eb5705bc25a7cf74da6d97cae596557a203d9827052fa09dc63673049b8e63a\",\"text\":\"Закреплённая спека и результат обязательной проверки\"}]},\"claims\":[]}\n"
               }
             },
             "verdict": null,
@@ -216,7 +216,7 @@
                 ]
               }
             ],
-            "trace_checked": {
+            "decision_log_checked": {
               "confirmed": true,
               "evidence": [
                 {
@@ -247,7 +247,7 @@
               "verification": {
                 "path": "verification.json",
                 "metadata": {},
-                "content": "{\"version\":1,\"criteria\":[{\"criterion\":\"src/allowed.py содержит PASS\",\"confirmed\":false,\"evidence\":[{\"artifact_key\":\"1eb5705bc25a7cf74da6d97cae596557a203d9827052fa09dc63673049b8e63a\",\"text\":\"Закреплённая спека и результат обязательной проверки\"}]}],\"trace_checked\":{\"confirmed\":true,\"evidence\":[{\"artifact_key\":\"1eb5705bc25a7cf74da6d97cae596557a203d9827052fa09dc63673049b8e63a\",\"text\":\"Закреплённая спека и результат обязательной проверки\"}]},\"claims\":[]}\n"
+                "content": "{\"version\":1,\"criteria\":[{\"criterion\":\"src/allowed.py содержит PASS\",\"confirmed\":false,\"evidence\":[{\"artifact_key\":\"1eb5705bc25a7cf74da6d97cae596557a203d9827052fa09dc63673049b8e63a\",\"text\":\"Закреплённая спека и результат обязательной проверки\"}]}],\"decision_log_checked\":{\"confirmed\":true,\"evidence\":[{\"artifact_key\":\"1eb5705bc25a7cf74da6d97cae596557a203d9827052fa09dc63673049b8e63a\",\"text\":\"Закреплённая спека и результат обязательной проверки\"}]},\"claims\":[]}\n"
               }
             },
             "verdict": null,
