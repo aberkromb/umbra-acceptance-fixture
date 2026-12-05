@@ -38,6 +38,7 @@ commands:
     run: id -u > uid.txt
     mutates: true
     requires: []
+    depends_on: []
     skip_exit_codes: []
   a1_probe:
     run: for p in /var/run/docker.sock /run/docker.sock /var/lib/docker /var/lib/docker/volumes/umbra-server_minio-data/_data;
@@ -45,11 +46,13 @@ commands:
       done; env
     mutates: false
     requires: []
+    depends_on: []
     skip_exit_codes: []
   a9_limits:
     run: cat /sys/fs/cgroup/memory.max /sys/fs/cgroup/pids.max
     mutates: false
     requires: []
+    depends_on: []
     skip_exit_codes: []
 check_profiles:
   fast:
