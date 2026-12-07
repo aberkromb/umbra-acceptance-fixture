@@ -11,54 +11,26 @@
         }
       ],
       "exit_code": 0,
-      "files": {
-        "test_changeset.json": {
-          "json": {
-            "version": 1,
-            "base_commit": {
-              "$copy": "/base_commit"
-            },
-            "files": {},
-            "deletions": []
-          }
-        },
-        "output.json": {
-          "json": {
-            "test_changeset": {
-              "path": "test_changeset.json",
-              "metadata": {}
+      "model_answer": {
+        "version": 4,
+        "kind": "completed",
+        "outputs": {
+          "test_changeset": {
+            "path": "test_changeset.json",
+            "metadata": {},
+            "content": {
+              "version": 1,
+              "files": [],
+              "deletions": []
             }
           }
         },
-        "decision-trace.json": {
-          "json": []
-        },
-        "model-response.json": {
-          "json": {
-            "version": 2,
-            "kind": "completed",
-            "outputs": {
-              "test_changeset": {
-                "path": "test_changeset.json",
-                "metadata": {},
-                "content": {
-                  "$json_text": {
-                    "version": 1,
-                    "base_commit": {
-                      "$copy": "/base_commit"
-                    },
-                    "files": {},
-                    "deletions": []
-                  }
-                }
-              }
-            },
-            "verdict": null,
-            "question": null,
-            "decision_trace": [],
-            "implementation_notes": null
-          }
-        },
+        "verdict": null,
+        "question": null,
+        "decision_log": [],
+        "implementation_notes": null
+      },
+      "files": {
         "usage.json": {
           "json": {
             "fixture": "implementation-stub"
