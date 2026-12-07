@@ -11,41 +11,25 @@
         }
       ],
       "exit_code": 0,
-      "files": {
-        "review_claims.json": {
-          "json": {
-            "version": 1,
-            "claims": []
-          }
-        },
-        "output.json": {
-          "json": {
-            "review_claims": {
-              "path": "review_claims.json",
-              "metadata": {}
+      "model_answer": {
+        "version": 4,
+        "kind": "completed",
+        "outputs": {
+          "review_claims": {
+            "path": "review_claims.json",
+            "metadata": {},
+            "content": {
+              "version": 1,
+              "claims": []
             }
           }
         },
-        "decision-trace.json": {
-          "json": []
-        },
-        "model-response.json": {
-          "json": {
-            "version": 2,
-            "kind": "completed",
-            "outputs": {
-              "review_claims": {
-                "path": "review_claims.json",
-                "metadata": {},
-                "content": "{\"version\":1,\"claims\":[]}\n"
-              }
-            },
-            "verdict": null,
-            "question": null,
-            "decision_trace": [],
-            "implementation_notes": null
-          }
-        },
+        "verdict": null,
+        "question": null,
+        "decision_log": [],
+        "implementation_notes": null
+      },
+      "files": {
         "usage.json": {
           "json": {
             "fixture": "implementation-stub"

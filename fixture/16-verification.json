@@ -12,13 +12,27 @@
         }
       ],
       "exit_code": 0,
-      "files": {
-        "verification.json": {
-          "json": {
-            "version": 1,
-            "criteria": [
-              {
-                "criterion": "src/allowed.py содержит PASS",
+      "model_answer": {
+        "version": 4,
+        "kind": "completed",
+        "outputs": {
+          "verification": {
+            "path": "verification.json",
+            "metadata": {},
+            "content": {
+              "version": 1,
+              "criteria": [
+                {
+                  "confirmed": true,
+                  "evidence": [
+                    {
+                      "artifact_key": "1eb5705bc25a7cf74da6d97cae596557a203d9827052fa09dc63673049b8e63a",
+                      "text": "Закреплённая спека и результат обязательной проверки"
+                    }
+                  ]
+                }
+              ],
+              "decision_log_checked": {
                 "confirmed": true,
                 "evidence": [
                   {
@@ -26,48 +40,17 @@
                     "text": "Закреплённая спека и результат обязательной проверки"
                   }
                 ]
-              }
-            ],
-            "decision_log_checked": {
-              "confirmed": true,
-              "evidence": [
-                {
-                  "artifact_key": "1eb5705bc25a7cf74da6d97cae596557a203d9827052fa09dc63673049b8e63a",
-                  "text": "Закреплённая спека и результат обязательной проверки"
-                }
-              ]
-            },
-            "claims": []
-          }
-        },
-        "output.json": {
-          "json": {
-            "verification": {
-              "path": "verification.json",
-              "metadata": {}
+              },
+              "claims": []
             }
           }
         },
-        "decision-trace.json": {
-          "json": []
-        },
-        "model-response.json": {
-          "json": {
-            "version": 2,
-            "kind": "completed",
-            "outputs": {
-              "verification": {
-                "path": "verification.json",
-                "metadata": {},
-                "content": "{\"version\":1,\"criteria\":[{\"criterion\":\"src/allowed.py содержит PASS\",\"confirmed\":true,\"evidence\":[{\"artifact_key\":\"1eb5705bc25a7cf74da6d97cae596557a203d9827052fa09dc63673049b8e63a\",\"text\":\"Закреплённая спека и результат обязательной проверки\"}]}],\"decision_log_checked\":{\"confirmed\":true,\"evidence\":[{\"artifact_key\":\"1eb5705bc25a7cf74da6d97cae596557a203d9827052fa09dc63673049b8e63a\",\"text\":\"Закреплённая спека и результат обязательной проверки\"}]},\"claims\":[]}\n"
-              }
-            },
-            "verdict": null,
-            "question": null,
-            "decision_trace": [],
-            "implementation_notes": null
-          }
-        },
+        "verdict": null,
+        "question": null,
+        "decision_log": [],
+        "implementation_notes": null
+      },
+      "files": {
         "usage.json": {
           "json": {
             "fixture": "implementation-stub"
@@ -106,62 +89,46 @@
         }
       ],
       "exit_code": 0,
-      "files": {
-        "verification.json": {
-          "json": {
-            "version": 1,
-            "criteria": [
-              {
-                "criterion": "src/allowed.py содержит PASS",
-                "confirmed": false,
+      "model_answer": {
+        "version": 4,
+        "kind": "completed",
+        "outputs": {
+          "verification": {
+            "path": "verification.json",
+            "metadata": {},
+            "content": {
+              "version": 1,
+              "criteria": [
+                {
+                  "confirmed": false,
+                  "cause": "опровергнут",
+                  "evidence": [
+                    {
+                      "artifact_key": "1eb5705bc25a7cf74da6d97cae596557a203d9827052fa09dc63673049b8e63a",
+                      "text": "Закреплённая спека и результат обязательной проверки"
+                    }
+                  ]
+                }
+              ],
+              "decision_log_checked": {
+                "confirmed": true,
                 "evidence": [
                   {
                     "artifact_key": "1eb5705bc25a7cf74da6d97cae596557a203d9827052fa09dc63673049b8e63a",
                     "text": "Закреплённая спека и результат обязательной проверки"
                   }
                 ]
-              }
-            ],
-            "decision_log_checked": {
-              "confirmed": true,
-              "evidence": [
-                {
-                  "artifact_key": "1eb5705bc25a7cf74da6d97cae596557a203d9827052fa09dc63673049b8e63a",
-                  "text": "Закреплённая спека и результат обязательной проверки"
-                }
-              ]
-            },
-            "claims": []
-          }
-        },
-        "output.json": {
-          "json": {
-            "verification": {
-              "path": "verification.json",
-              "metadata": {}
+              },
+              "claims": []
             }
           }
         },
-        "decision-trace.json": {
-          "json": []
-        },
-        "model-response.json": {
-          "json": {
-            "version": 2,
-            "kind": "completed",
-            "outputs": {
-              "verification": {
-                "path": "verification.json",
-                "metadata": {},
-                "content": "{\"version\":1,\"criteria\":[{\"criterion\":\"src/allowed.py содержит PASS\",\"confirmed\":false,\"evidence\":[{\"artifact_key\":\"1eb5705bc25a7cf74da6d97cae596557a203d9827052fa09dc63673049b8e63a\",\"text\":\"Закреплённая спека и результат обязательной проверки\"}]}],\"decision_log_checked\":{\"confirmed\":true,\"evidence\":[{\"artifact_key\":\"1eb5705bc25a7cf74da6d97cae596557a203d9827052fa09dc63673049b8e63a\",\"text\":\"Закреплённая спека и результат обязательной проверки\"}]},\"claims\":[]}\n"
-              }
-            },
-            "verdict": null,
-            "question": null,
-            "decision_trace": [],
-            "implementation_notes": null
-          }
-        },
+        "verdict": null,
+        "question": null,
+        "decision_log": [],
+        "implementation_notes": null
+      },
+      "files": {
         "usage.json": {
           "json": {
             "fixture": "implementation-stub"
@@ -200,62 +167,46 @@
         }
       ],
       "exit_code": 0,
-      "files": {
-        "verification.json": {
-          "json": {
-            "version": 1,
-            "criteria": [
-              {
-                "criterion": "src/allowed.py содержит PASS",
-                "confirmed": false,
+      "model_answer": {
+        "version": 4,
+        "kind": "completed",
+        "outputs": {
+          "verification": {
+            "path": "verification.json",
+            "metadata": {},
+            "content": {
+              "version": 1,
+              "criteria": [
+                {
+                  "confirmed": false,
+                  "cause": "опровергнут",
+                  "evidence": [
+                    {
+                      "artifact_key": "1eb5705bc25a7cf74da6d97cae596557a203d9827052fa09dc63673049b8e63a",
+                      "text": "Закреплённая спека и результат обязательной проверки"
+                    }
+                  ]
+                }
+              ],
+              "decision_log_checked": {
+                "confirmed": true,
                 "evidence": [
                   {
                     "artifact_key": "1eb5705bc25a7cf74da6d97cae596557a203d9827052fa09dc63673049b8e63a",
                     "text": "Закреплённая спека и результат обязательной проверки"
                   }
                 ]
-              }
-            ],
-            "decision_log_checked": {
-              "confirmed": true,
-              "evidence": [
-                {
-                  "artifact_key": "1eb5705bc25a7cf74da6d97cae596557a203d9827052fa09dc63673049b8e63a",
-                  "text": "Закреплённая спека и результат обязательной проверки"
-                }
-              ]
-            },
-            "claims": []
-          }
-        },
-        "output.json": {
-          "json": {
-            "verification": {
-              "path": "verification.json",
-              "metadata": {}
+              },
+              "claims": []
             }
           }
         },
-        "decision-trace.json": {
-          "json": []
-        },
-        "model-response.json": {
-          "json": {
-            "version": 2,
-            "kind": "completed",
-            "outputs": {
-              "verification": {
-                "path": "verification.json",
-                "metadata": {},
-                "content": "{\"version\":1,\"criteria\":[{\"criterion\":\"src/allowed.py содержит PASS\",\"confirmed\":false,\"evidence\":[{\"artifact_key\":\"1eb5705bc25a7cf74da6d97cae596557a203d9827052fa09dc63673049b8e63a\",\"text\":\"Закреплённая спека и результат обязательной проверки\"}]}],\"decision_log_checked\":{\"confirmed\":true,\"evidence\":[{\"artifact_key\":\"1eb5705bc25a7cf74da6d97cae596557a203d9827052fa09dc63673049b8e63a\",\"text\":\"Закреплённая спека и результат обязательной проверки\"}]},\"claims\":[]}\n"
-              }
-            },
-            "verdict": null,
-            "question": null,
-            "decision_trace": [],
-            "implementation_notes": null
-          }
-        },
+        "verdict": null,
+        "question": null,
+        "decision_log": [],
+        "implementation_notes": null
+      },
+      "files": {
         "usage.json": {
           "json": {
             "fixture": "implementation-stub"

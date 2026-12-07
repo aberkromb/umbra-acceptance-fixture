@@ -1,7 +1,12 @@
-version: 4
+version: 5
 project_name: Umbra
-inputs:
-- work/task.md
+context_files:
+  max_step_bytes: 1048576
+  entries:
+  - path: work/task.md
+    purpose: файл фикстуры теста
+    kinds:
+    - work
 materials:
   task_01_preflight: fixture/01-preflight.json
   task_05_code: fixture/05-code.json
@@ -13,9 +18,8 @@ workspace:
   exclude: []
   max_files: 16
   max_bytes: 32768
-protected: []
-context:
-  text: scenario:first
+protected:
+- scenario-first
 zones:
   code:
     kind: code

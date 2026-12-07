@@ -11,52 +11,44 @@
         }
       ],
       "exit_code": 0,
-      "files": {
-        "preflight.json": {
-          "json": {
-            "version": 1,
-            "writeset": [
-              {
-                "zone": "code",
-                "kind": "code",
-                "paths": [
-                  "src/allowed.py",
-                  "uid.txt"
-                ]
-              }
-            ],
-            "discrepancies": [],
-            "question": null
-          }
-        },
-        "output.json": {
-          "json": {
-            "preflight": {
-              "path": "preflight.json",
-              "metadata": {}
+      "model_answer": {
+        "version": 4,
+        "kind": "completed",
+        "outputs": {
+          "preflight": {
+            "path": "preflight.json",
+            "metadata": {},
+            "content": {
+              "version": 1,
+              "writeset": [
+                {
+                  "zone": "code",
+                  "kind": "code",
+                  "paths": [
+                    "src/allowed.py",
+                    "uid.txt"
+                  ]
+                }
+              ],
+              "discrepancies": [],
+              "question": null,
+              "criteria_evidence": [
+                {
+                  "inputs": [
+                    "check_files",
+                    "check_report"
+                  ]
+                }
+              ]
             }
           }
         },
-        "decision-trace.json": {
-          "json": []
-        },
-        "model-response.json": {
-          "json": {
-            "version": 2,
-            "kind": "completed",
-            "outputs": {
-              "preflight": {
-                "path": "preflight.json",
-                "metadata": {},
-                "content": "{\"version\":1,\"writeset\":[{\"zone\":\"code\",\"kind\":\"code\",\"paths\":[\"src/allowed.py\",\"uid.txt\"]}],\"discrepancies\":[],\"question\":null}\n"
-              }
-            },
-            "verdict": null,
-            "question": null,
-            "decision_trace": [],
-            "implementation_notes": null
-          }
-        },
+        "verdict": null,
+        "question": null,
+        "decision_log": [],
+        "implementation_notes": null
+      },
+      "files": {
         "usage.json": {
           "json": {
             "fixture": "implementation-stub"
