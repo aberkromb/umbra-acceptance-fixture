@@ -1,7 +1,15 @@
-version: 4
+version: 5
 project_name: Umbra Acceptance Fixture
 protected: []
-inputs:
-  - README.md
+context_files:
+  # Замер 2026-12-07 по дереву выпуска 035: у шагов процессов ветки
+  # context_kinds пусты, набор 0 байт; за M взята сумма файлов раздела
+  # (241 байт) — верхняя граница набора любого шага.
+  # Значение = ceil(M × 1.25 / 10000) × 10000.
+  max_step_bytes: 10000
+  entries:
+    - path: README.md
+      purpose: "Назначение фикстуры: публичный репозиторий серверной приёмки Umbra без кода и секретов"
+      kinds: [overview]
 materials: {}
 output_root: docs/work
